@@ -9,13 +9,29 @@
     "Only the latest five native observations are fetched, so older revisions can be missed.",
     "The collection covers a subset of the five-layer model; missing sources are not imputed."
   ],
-  "capture_id": "20261203T051910042260Z_986b3c9b22e4",
-  "completed_at": "2026-12-03T05:19:16.548848Z",
+  "capture_id": "20261204T060840334454Z_787f7c89e0d4",
+  "completed_at": "2026-12-04T06:08:52.982781Z",
   "derived": {
     "SOFR_IORB": {
-      "reason": "both_inputs_must_have_successful_capture",
+      "formula": "100 * (SOFR - IORB), identical observation date",
+      "input_captures": [
+        {
+          "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/SOFR.json",
+          "raw_sha256": "1e597608cbca21a6fe9f59e9c2cbe754dc1af0c23108ccb2de1b70dff359da61",
+          "series_id": "SOFR"
+        },
+        {
+          "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/IORB.json",
+          "raw_sha256": "87ab47d735f537a7a4524db563d06f5e596065dad2a4bc8fc1e7122f16474e81",
+          "series_id": "IORB"
+        }
+      ],
+      "known_by": "2026-12-04T06:08:44.910599Z",
+      "observation_date": "2026-12-02",
       "research_eligible": false,
-      "status": "unavailable"
+      "status": "ok",
+      "units": "basis points",
+      "value": 9.00000000000003
     }
   },
   "research_eligible": false,
@@ -23,17 +39,21 @@
   "series": {
     "DPSACBW027SBOG": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-03T05:19:13.302630Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:46.606441Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 15,
+        "age_calendar_days": 16,
         "basis": "native_observation_date",
         "basis_date": "2026-11-18",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 15,
+        "raw_reference_age_days": 16,
         "reference_date_stale": false,
         "stale_after_days": 21
+      },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/DPSACBW027SBOG.json",
+        "raw_sha256": "86eb1f7a55597122f240c0db6dfb7792c01fef810310fc6eccf8470a4ea40528",
+        "retrieved_at": "2026-12-04T06:08:46.606441Z"
       },
       "last_good": {
         "fingerprint": "2e7a8db81f7410c6b9ac31167a33fedc3de507a64c17ea104edf744dc36aeaa9",
@@ -88,21 +108,25 @@
       "layer": 2,
       "research_eligible": false,
       "series_id": "DPSACBW027SBOG",
-      "status": "error"
+      "status": "ok"
     },
     "DRTSCILM": {
       "block": "bank_credit",
-      "checked_at": "2026-12-03T05:19:16.170424Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:52.270363Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 63,
+        "age_calendar_days": 64,
         "basis": "native_observation_date",
         "basis_date": "2026-10-01",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 63,
+        "raw_reference_age_days": 64,
         "reference_date_stale": false,
         "stale_after_days": 190
+      },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/DRTSCILM.json",
+        "raw_sha256": "ff0bbd3ddc0a907c753ea6381786502ca0be9f8f652b083a3133ca42af658950",
+        "retrieved_at": "2026-12-04T06:08:52.270363Z"
       },
       "last_good": {
         "fingerprint": "5af729408babf580fb522fbfe30d8a85f11f4bbd2bfee7af270d711e866ecc9d",
@@ -157,228 +181,244 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "DRTSCILM",
-      "status": "error"
+      "status": "ok"
     },
     "ECBASSETSW": {
       "block": "ecb",
-      "checked_at": "2026-12-03T05:19:15.416504Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:50.836374Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 13,
+        "age_calendar_days": 7,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-20",
+        "basis_date": "2026-11-27",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 13,
+        "raw_reference_age_days": 7,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/ECBASSETSW.json",
+        "raw_sha256": "a0c962f198ee419bef29ed39323033e8c0997e106e16959e44aaadf7549af5ee",
+        "retrieved_at": "2026-12-04T06:08:50.836374Z"
+      },
       "last_good": {
-        "fingerprint": "e88200b8e962b384f83c342a1137888e33e810b209dc4fbacef01256b9389153",
-        "known_by": "2026-11-24T23:32:21.089822Z",
-        "observation_date": "2026-11-20",
+        "fingerprint": "3ae063c2f918ef105c3d47de70ce4fd4bf69a407894d7f778b1fa5650c315556",
+        "known_by": "2026-12-04T06:08:50.836374Z",
+        "observation_date": "2026-11-27",
         "observations": [
           {
+            "date": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "5917480"
+          },
+          {
             "date": "2026-11-20",
-            "realtime_end": "2026-11-24",
-            "realtime_start": "2026-11-24",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "5923063"
           },
           {
             "date": "2026-11-13",
-            "realtime_end": "2026-11-24",
-            "realtime_start": "2026-11-24",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "5906258.0"
           },
           {
             "date": "2026-11-06",
-            "realtime_end": "2026-11-24",
-            "realtime_start": "2026-11-24",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "5913173.0"
           },
           {
             "date": "2026-10-30",
-            "realtime_end": "2026-11-24",
-            "realtime_start": "2026-11-24",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "5945410.0"
-          },
-          {
-            "date": "2026-10-23",
-            "realtime_end": "2026-11-24",
-            "realtime_start": "2026-11-24",
-            "value": "5934983.0"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261124T233206020985Z_42120a7d07f1/ECBASSETSW.json",
-        "raw_sha256": "3ccf40f56c23042774a066e32b01b2a4ee5b3e801d672eca7ecdd41274517395",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/ECBASSETSW.json",
+        "raw_sha256": "a0c962f198ee419bef29ed39323033e8c0997e106e16959e44aaadf7549af5ee",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-24T23:32:21.089822Z",
+        "retrieved_at": "2026-12-04T06:08:50.836374Z",
         "source_frequency": "Weekly",
-        "source_last_updated": "2026-11-24 11:04:56-06",
+        "source_last_updated": "2026-12-01 11:02:28-06",
         "source_units": "Millions of Euros",
         "source_url": "https://fred.stlouisfed.org/series/ECBASSETSW",
-        "source_vintage_end": "2026-11-24",
-        "source_vintage_start": "2026-11-24",
-        "value": "5923063"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "5917480"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "ECBASSETSW",
-      "status": "error"
+      "status": "ok"
     },
     "IORB": {
       "block": "fed_funding",
-      "checked_at": "2026-12-03T05:19:12.499411Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:44.910599Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 2,
+        "age_calendar_days": 0,
         "basis": "native_observation_date",
-        "basis_date": "2026-12-01",
+        "basis_date": "2026-12-04",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 2,
+        "raw_reference_age_days": 0,
         "reference_date_stale": false,
         "stale_after_days": 7
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/IORB.json",
+        "raw_sha256": "87ab47d735f537a7a4524db563d06f5e596065dad2a4bc8fc1e7122f16474e81",
+        "retrieved_at": "2026-12-04T06:08:44.910599Z"
+      },
       "last_good": {
-        "fingerprint": "df4cda8ddf148cb74d2907f220b5b42d68bb92659d45bbb8acbe0ed627d61407",
-        "known_by": "2026-12-01T07:04:06.655988Z",
-        "observation_date": "2026-12-01",
+        "fingerprint": "b5234892d3fc74141275a8024c71aaf615bcf3295f5bd6fe92ba14ea354fb8a6",
+        "known_by": "2026-12-04T06:08:44.910599Z",
+        "observation_date": "2026-12-04",
         "observations": [
           {
+            "date": "2026-12-04",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "3.9"
+          },
+          {
+            "date": "2026-12-03",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "3.9"
+          },
+          {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "3.9"
+          },
+          {
             "date": "2026-12-01",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "3.9"
           },
           {
             "date": "2026-11-30",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
-            "value": "3.9"
-          },
-          {
-            "date": "2026-11-29",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
-            "value": "3.9"
-          },
-          {
-            "date": "2026-11-28",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
-            "value": "3.9"
-          },
-          {
-            "date": "2026-11-27",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "3.9"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261201T070401108059Z_8decd6684ce7/IORB.json",
-        "raw_sha256": "7ebee23fcbc4c1939d4dc7607ef53bb968dfb6a49af397359d8c78108fcee2e3",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/IORB.json",
+        "raw_sha256": "87ab47d735f537a7a4524db563d06f5e596065dad2a4bc8fc1e7122f16474e81",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-12-01T07:04:06.655988Z",
+        "retrieved_at": "2026-12-04T06:08:44.910599Z",
         "source_frequency": "Daily, 7-Day",
-        "source_last_updated": "2026-11-30 15:31:22-06",
+        "source_last_updated": "2026-12-03 15:31:28-06",
         "source_units": "Percent",
         "source_url": "https://fred.stlouisfed.org/series/IORB",
-        "source_vintage_end": "2026-12-01",
-        "source_vintage_start": "2026-12-01",
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
         "value": "3.9"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "IORB",
-      "status": "error"
+      "status": "ok"
     },
     "JPNASSETS": {
       "block": "boj",
-      "checked_at": "2026-12-03T05:19:15.817215Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:51.527101Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 63,
+        "age_calendar_days": 33,
         "basis": "native_observation_date",
-        "basis_date": "2026-10-01",
+        "basis_date": "2026-11-01",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 63,
+        "raw_reference_age_days": 33,
         "reference_date_stale": false,
         "stale_after_days": 75
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/JPNASSETS.json",
+        "raw_sha256": "8c64a5212776b882dd8ca62b5d001ab2b50405293018257966201a4ae5df7433",
+        "retrieved_at": "2026-12-04T06:08:51.527101Z"
+      },
       "last_good": {
-        "fingerprint": "c8d7befce90665863eb00aea1975d4c7e7bca3ead3959a15680a424bf57ed2ea",
-        "known_by": "2026-11-05T11:13:56.321998Z",
-        "observation_date": "2026-10-01",
+        "fingerprint": "1100fe3790c39c6e179c3641522fe2e90454f446bb30eda18ad40a190c78ba2c",
+        "known_by": "2026-12-04T06:08:51.527101Z",
+        "observation_date": "2026-11-01",
         "observations": [
           {
+            "date": "2026-11-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "6274633"
+          },
+          {
             "date": "2026-10-01",
-            "realtime_end": "2026-11-05",
-            "realtime_start": "2026-11-05",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6261882"
           },
           {
             "date": "2026-09-01",
-            "realtime_end": "2026-11-05",
-            "realtime_start": "2026-11-05",
-            "value": "6250253"
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "6255109"
           },
           {
             "date": "2026-08-01",
-            "realtime_end": "2026-11-05",
-            "realtime_start": "2026-11-05",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6446620"
           },
           {
             "date": "2026-07-01",
-            "realtime_end": "2026-11-05",
-            "realtime_start": "2026-11-05",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6442957"
-          },
-          {
-            "date": "2026-06-01",
-            "realtime_end": "2026-11-05",
-            "realtime_start": "2026-11-05",
-            "value": "6395509.0"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261105T111343852222Z_89150913fa2d/JPNASSETS.json",
-        "raw_sha256": "dad32b6a29d59d598f7ea315adc93f3b7a9e88f1fe8dc0d3f888eb3badb710c2",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/JPNASSETS.json",
+        "raw_sha256": "8c64a5212776b882dd8ca62b5d001ab2b50405293018257966201a4ae5df7433",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-05T11:13:56.321998Z",
+        "retrieved_at": "2026-12-04T06:08:51.527101Z",
         "source_frequency": "Monthly, End of Period",
-        "source_last_updated": "2026-11-04 20:11:29-06",
+        "source_last_updated": "2026-12-02 20:12:30-06",
         "source_units": "100 Million Yen",
         "source_url": "https://fred.stlouisfed.org/series/JPNASSETS",
-        "source_vintage_end": "2026-11-05",
-        "source_vintage_start": "2026-11-05",
-        "value": "6261882"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "6274633"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "JPNASSETS",
-      "status": "error"
+      "status": "ok"
     },
     "MMMFFAQ027S": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-03T05:19:16.548796Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:52.982037Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 156,
+        "age_calendar_days": 157,
         "basis": "verified_quarter_end",
         "basis_date": "2026-06-30",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 246,
+        "raw_reference_age_days": 247,
         "reference_date_stale": false,
         "stale_after_days": 190
+      },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/MMMFFAQ027S.json",
+        "raw_sha256": "c554bcf3c18897a52947c76afc668c8a9708833dfdc1f3b4784ef9f76019e67c",
+        "retrieved_at": "2026-12-04T06:08:52.982037Z"
       },
       "last_good": {
         "fingerprint": "a807e8a4b80b62ce3f33bbdea688a617ebb9639ad6b2c6d0953e670e00cbdfdb",
@@ -433,147 +473,165 @@
       "layer": 2,
       "research_eligible": false,
       "series_id": "MMMFFAQ027S",
-      "status": "error"
+      "status": "ok"
     },
     "RRPONTSYD": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:11.323513Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:42.688754Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 3,
+        "age_calendar_days": 1,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-30",
+        "basis_date": "2026-12-03",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 3,
+        "raw_reference_age_days": 1,
         "reference_date_stale": false,
         "stale_after_days": 7
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/RRPONTSYD.json",
+        "raw_sha256": "1787172458a2fc25ec762b7a1ddff77166dbc3044236a126048507897903b79f",
+        "retrieved_at": "2026-12-04T06:08:42.688754Z"
+      },
       "last_good": {
-        "fingerprint": "63d332b5fc5c9bb49aafee40921cdeba4c38fc2b4298d77b157d810d7a775bb9",
-        "known_by": "2026-12-01T07:04:03.622490Z",
-        "observation_date": "2026-11-30",
+        "fingerprint": "a4487d28db85775cbcd69814962f84f9192d98e6365bb7ef826e5f0d3256074b",
+        "known_by": "2026-12-04T06:08:42.688754Z",
+        "observation_date": "2026-12-03",
         "observations": [
           {
+            "date": "2026-12-03",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "0.94"
+          },
+          {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "0.876"
+          },
+          {
+            "date": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "0.57"
+          },
+          {
             "date": "2026-11-30",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "0.242"
           },
           {
             "date": "2026-11-27",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "0.35"
-          },
-          {
-            "date": "2026-11-25",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
-            "value": "0.3"
-          },
-          {
-            "date": "2026-11-24",
-            "realtime_end": "2026-12-01",
-            "realtime_start": "2026-12-01",
-            "value": "0.301"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261201T070401108059Z_8decd6684ce7/RRPONTSYD.json",
-        "raw_sha256": "5365ffaacd57bb6bf7384f40a541e3742890f91cc360b1e37688b196ce32b67a",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/RRPONTSYD.json",
+        "raw_sha256": "1787172458a2fc25ec762b7a1ddff77166dbc3044236a126048507897903b79f",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-12-01T07:04:03.622490Z",
+        "retrieved_at": "2026-12-04T06:08:42.688754Z",
         "source_frequency": "Daily",
-        "source_last_updated": "2026-11-30 13:02:36-06",
+        "source_last_updated": "2026-12-03 13:03:35-06",
         "source_units": "Billions of US Dollars",
         "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-        "source_vintage_end": "2026-12-01",
-        "source_vintage_start": "2026-12-01",
-        "value": "0.242"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "0.94"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "RRPONTSYD",
-      "status": "error"
+      "status": "ok"
     },
     "SOFR": {
       "block": "fed_funding",
-      "checked_at": "2026-12-03T05:19:12.062255Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:44.240697Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 6,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-27",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 6,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 7
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/SOFR.json",
+        "raw_sha256": "1e597608cbca21a6fe9f59e9c2cbe754dc1af0c23108ccb2de1b70dff359da61",
+        "retrieved_at": "2026-12-04T06:08:44.240697Z"
+      },
       "last_good": {
-        "fingerprint": "ae156d0fc8b3913f9fecc9d27b913f544477656e5b91a6db22b7c430a9daf353",
-        "known_by": "2026-11-30T15:49:48.599156Z",
-        "observation_date": "2026-11-27",
+        "fingerprint": "a860131c5b40173180a34444d9ef93cd5dcff747e75ee7a074d79b5d643b6973",
+        "known_by": "2026-12-04T06:08:44.240697Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "3.99"
+          },
+          {
+            "date": "2026-12-01",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "4.02"
+          },
+          {
+            "date": "2026-11-30",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "4.03"
+          },
+          {
             "date": "2026-11-27",
-            "realtime_end": "2026-11-30",
-            "realtime_start": "2026-11-30",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "3.98"
-          },
-          {
-            "date": "2026-11-25",
-            "realtime_end": "2026-11-30",
-            "realtime_start": "2026-11-30",
-            "value": "3.95"
-          },
-          {
-            "date": "2026-11-24",
-            "realtime_end": "2026-11-30",
-            "realtime_start": "2026-11-30",
-            "value": "3.94"
-          },
-          {
-            "date": "2026-11-23",
-            "realtime_end": "2026-11-30",
-            "realtime_start": "2026-11-30",
-            "value": "3.92"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261130T154943713305Z_2f12b22bb554/SOFR.json",
-        "raw_sha256": "9770c4b86aa4977b2649046b9558c113e856c0f324636915a4813b76ced135af",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/SOFR.json",
+        "raw_sha256": "1e597608cbca21a6fe9f59e9c2cbe754dc1af0c23108ccb2de1b70dff359da61",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-30T15:49:48.599156Z",
+        "retrieved_at": "2026-12-04T06:08:44.240697Z",
         "source_frequency": "Daily",
-        "source_last_updated": "2026-11-30 07:02:35-06",
+        "source_last_updated": "2026-12-03 07:02:39-06",
         "source_units": "Percent",
         "source_url": "https://fred.stlouisfed.org/series/SOFR",
-        "source_vintage_end": "2026-11-30",
-        "source_vintage_start": "2026-11-30",
-        "value": "3.98"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "3.99"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "SOFR",
-      "status": "error"
+      "status": "ok"
     },
     "TOTBKCR": {
       "block": "bank_credit",
-      "checked_at": "2026-12-03T05:19:12.813902Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:45.865828Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 15,
+        "age_calendar_days": 16,
         "basis": "native_observation_date",
         "basis_date": "2026-11-18",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 15,
+        "raw_reference_age_days": 16,
         "reference_date_stale": false,
         "stale_after_days": 21
+      },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/TOTBKCR.json",
+        "raw_sha256": "a67dc5bfb77510aa37db6260ce1b885c42266a1358748069aefd7b52929a2404",
+        "retrieved_at": "2026-12-04T06:08:45.865828Z"
       },
       "last_good": {
         "fingerprint": "4b71b2dd0cc69733d53f99dd422097303a5ccef81af0df083572c40c64a9224c",
@@ -628,21 +686,25 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "TOTBKCR",
-      "status": "error"
+      "status": "ok"
     },
     "TOTLL": {
       "block": "bank_credit",
-      "checked_at": "2026-12-03T05:19:15.061539Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:49.705663Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 15,
+        "age_calendar_days": 16,
         "basis": "native_observation_date",
         "basis_date": "2026-11-18",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 15,
+        "raw_reference_age_days": 16,
         "reference_date_stale": false,
         "stale_after_days": 21
+      },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/TOTLL.json",
+        "raw_sha256": "58aa99f8177be9de96349ecc08a691479169f902883081eae19da08b26fbc627",
+        "retrieved_at": "2026-12-04T06:08:49.705663Z"
       },
       "last_good": {
         "fingerprint": "7e9573874d077b2f16b891440cc57689942a332a2e29830385d6a3e8d1e3d6fb",
@@ -697,422 +759,446 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "TOTLL",
-      "status": "error"
+      "status": "ok"
     },
     "WALCL": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:10.584649Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:41.162309Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WALCL.json",
+        "raw_sha256": "05b477e665756394df61fb2b51b24f61a58e79271c0aadf972f0eb8bf5ad44c7",
+        "retrieved_at": "2026-12-04T06:08:41.162309Z"
+      },
       "last_good": {
-        "fingerprint": "0bd89299c9aca1c07cd2758ee2e11e6c795587ea2dbccf9b3ef6c6a863363cb4",
-        "known_by": "2026-11-27T23:36:49.071031Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "70879799ed5f08b395991f7387f54d174cfe8fa39296c5dd2aaa04c845577a18",
+        "known_by": "2026-12-04T06:08:41.162309Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "6737773"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6732044"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6741452"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6758867"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "6748145"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "6745635"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WALCL.json",
-        "raw_sha256": "808c1b3aeb0f2a315dbf8e14bb83bb01a08eeaf3e7304e21a8daa65a38c743fc",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WALCL.json",
+        "raw_sha256": "05b477e665756394df61fb2b51b24f61a58e79271c0aadf972f0eb8bf5ad44c7",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:36:49.071031Z",
+        "retrieved_at": "2026-12-04T06:08:41.162309Z",
         "source_frequency": "Weekly, As of Wednesday",
-        "source_last_updated": "2026-11-27 15:31:45-06",
+        "source_last_updated": "2026-12-03 15:32:44-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WALCL",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "6732044"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "6737773"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WALCL",
-      "status": "error"
+      "status": "ok"
     },
     "WDTGAL": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:14.538014Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:48.963928Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WDTGAL.json",
+        "raw_sha256": "77073de6fb2a2e6c88221d05a5c6f3b672c422100a5917b954fde0be3205a36b",
+        "retrieved_at": "2026-12-04T06:08:48.963928Z"
+      },
       "last_good": {
-        "fingerprint": "a4bbb94f0934761411f1e5cf28f37d4d603839ab1b2b6b0bc41f55832477ec08",
-        "known_by": "2026-11-27T23:37:00.766332Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "402c7afd1c0cdea5675e972a3109c806fd7fb9b89266470524e8b94f1350d479",
+        "known_by": "2026-12-04T06:08:48.963928Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "944665"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "923563"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "892310"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "912134"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "936248"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "1015632"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WDTGAL.json",
-        "raw_sha256": "2550e65a0f8c9752683e9de305f074f7394aaffaa85b47126e23a9f1771e00fa",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WDTGAL.json",
+        "raw_sha256": "77073de6fb2a2e6c88221d05a5c6f3b672c422100a5917b954fde0be3205a36b",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:37:00.766332Z",
+        "retrieved_at": "2026-12-04T06:08:48.963928Z",
         "source_frequency": "Weekly, As of Wednesday",
-        "source_last_updated": "2026-11-27 15:32:08-06",
+        "source_last_updated": "2026-12-03 15:33:03-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WDTGAL",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "923563"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "944665"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WDTGAL",
-      "status": "error"
+      "status": "ok"
     },
     "WLRRAOL": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:14.145456Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:48.150144Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WLRRAOL.json",
+        "raw_sha256": "8c94b3b3407228e8bd026c8b53fbd469b39a0bb1f085410bf3cd745a268a261d",
+        "retrieved_at": "2026-12-04T06:08:48.150144Z"
+      },
       "last_good": {
-        "fingerprint": "e1e585f5ffd41622bad74ff3119fb6ca009042b118132d68796354427ccdee84",
-        "known_by": "2026-11-27T23:36:59.322492Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "86aa162ed9674d29b8610b070011b8149bb7fa27a0422cf0436822b61f8f7f2d",
+        "known_by": "2026-12-04T06:08:48.150144Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "876"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "300"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "331"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "152"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "225"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "176"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WLRRAOL.json",
-        "raw_sha256": "ffb3f0de41a8cd64cc932a316206e983ea8a416d83ef05df80ef92b3f33629fe",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WLRRAOL.json",
+        "raw_sha256": "8c94b3b3407228e8bd026c8b53fbd469b39a0bb1f085410bf3cd745a268a261d",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:36:59.322492Z",
+        "retrieved_at": "2026-12-04T06:08:48.150144Z",
         "source_frequency": "Weekly, As of Wednesday",
-        "source_last_updated": "2026-11-27 15:31:50-06",
+        "source_last_updated": "2026-12-03 15:32:18-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WLRRAOL",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "300"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "876"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WLRRAOL",
-      "status": "error"
+      "status": "ok"
     },
     "WRBWFRBL": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:13.636907Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:47.287165Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WRBWFRBL.json",
+        "raw_sha256": "8b0ba582c68856f8db7cf3f71729d625e41e51155a057920c7b3ecb36791d230",
+        "retrieved_at": "2026-12-04T06:08:47.287165Z"
+      },
       "last_good": {
-        "fingerprint": "fd16f77dab04a89f4eb605c593ffd93d2140bc08219a8a73b4ca641307def37a",
-        "known_by": "2026-11-27T23:36:58.351654Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "fdad3a37b89b4d6d9212069a7a7160119bacc13674e7be8a7a82a91a3e8af043",
+        "known_by": "2026-12-04T06:08:47.287165Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "2911233"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2928659"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "3001790"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2969977"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2962804"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "2895236"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WRBWFRBL.json",
-        "raw_sha256": "cb8779f53bd09fcb6955b530579d9d79d18db58d78a77eb46cdff252dc90227e",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WRBWFRBL.json",
+        "raw_sha256": "8b0ba582c68856f8db7cf3f71729d625e41e51155a057920c7b3ecb36791d230",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:36:58.351654Z",
+        "retrieved_at": "2026-12-04T06:08:47.287165Z",
         "source_frequency": "Weekly, As of Wednesday",
-        "source_last_updated": "2026-11-27 15:31:27-06",
+        "source_last_updated": "2026-12-03 15:32:13-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WRBWFRBL",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "2928659"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "2911233"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WRBWFRBL",
-      "status": "error"
+      "status": "ok"
     },
     "WRESBAL": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:10.973711Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:41.856394Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WRESBAL.json",
+        "raw_sha256": "e0e9d69578374e18cc070eb722329b99e0b1ecd82573c4bb643cfa3ce0a0816a",
+        "retrieved_at": "2026-12-04T06:08:41.856394Z"
+      },
       "last_good": {
-        "fingerprint": "2ee16724feb49999793bbdb53a066e630916c15a6e3a29041201fba88d2a5653",
-        "known_by": "2026-11-27T23:36:50.482599Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "99b2358a82631cecce8e06a5bfda88efaaa04885ffc3f0f31bac4af26dbcb713",
+        "known_by": "2026-12-04T06:08:41.856394Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "2905422"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2963667"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2979656"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2960603"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "2930088"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "2893770"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WRESBAL.json",
-        "raw_sha256": "d18e6e8bb8c52fdf02935017f9529073ca484b9ca9df35928bb58dff8dddfd73",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WRESBAL.json",
+        "raw_sha256": "e0e9d69578374e18cc070eb722329b99e0b1ecd82573c4bb643cfa3ce0a0816a",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:36:50.482599Z",
+        "retrieved_at": "2026-12-04T06:08:41.856394Z",
         "source_frequency": "Weekly, Ending Wednesday",
-        "source_last_updated": "2026-11-27 15:31:32-06",
+        "source_last_updated": "2026-12-03 15:32:43-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "2963667"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "2905422"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WRESBAL",
-      "status": "error"
+      "status": "ok"
     },
     "WTREGEN": {
       "block": "fed",
-      "checked_at": "2026-12-03T05:19:11.697393Z",
-      "error": "http_400",
-      "fetch_failed": true,
+      "checked_at": "2026-12-04T06:08:43.330400Z",
+      "error": null,
       "freshness": {
-        "age_calendar_days": 8,
+        "age_calendar_days": 2,
         "basis": "native_observation_date",
-        "basis_date": "2026-11-25",
+        "basis_date": "2026-12-02",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 8,
+        "raw_reference_age_days": 2,
         "reference_date_stale": false,
         "stale_after_days": 21
       },
+      "last_capture": {
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WTREGEN.json",
+        "raw_sha256": "6305b9d56fee568a9e63ca7a683ce74edbd57f524ee297c1f7c187fc32040643",
+        "retrieved_at": "2026-12-04T06:08:43.330400Z"
+      },
       "last_good": {
-        "fingerprint": "6663605a40363a5f9fe77412f7fd964e5444ed0fd148d6525a13347c07e6ea3b",
-        "known_by": "2026-11-27T23:36:52.786188Z",
-        "observation_date": "2026-11-25",
+        "fingerprint": "20e2dbb2f54e2ef1ba29c3958d2ca94814b159a3f8b55c2162a7d4e1e4fb1eb6",
+        "known_by": "2026-12-04T06:08:43.330400Z",
+        "observation_date": "2026-12-02",
         "observations": [
           {
+            "date": "2026-12-02",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
+            "value": "962700"
+          },
+          {
             "date": "2026-11-25",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "902038"
           },
           {
             "date": "2026-11-18",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "916613"
           },
           {
             "date": "2026-11-11",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "914370"
           },
           {
             "date": "2026-11-04",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
+            "realtime_end": "2026-12-04",
+            "realtime_start": "2026-12-04",
             "value": "957175"
-          },
-          {
-            "date": "2026-10-28",
-            "realtime_end": "2026-11-27",
-            "realtime_start": "2026-11-27",
-            "value": "999727"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261127T233647966930Z_a11f27532ec5/WTREGEN.json",
-        "raw_sha256": "96d081cd348416010f529e5d6f94520102715e6fdcbfaddea192881a893e8ec8",
+        "raw_path": "raw/20261204T060840334454Z_787f7c89e0d4/WTREGEN.json",
+        "raw_sha256": "6305b9d56fee568a9e63ca7a683ce74edbd57f524ee297c1f7c187fc32040643",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-11-27T23:36:52.786188Z",
+        "retrieved_at": "2026-12-04T06:08:43.330400Z",
         "source_frequency": "Weekly, Ending Wednesday",
-        "source_last_updated": "2026-11-27 15:31:39-06",
+        "source_last_updated": "2026-12-03 15:32:17-06",
         "source_units": "Millions of U.S. Dollars",
         "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
-        "source_vintage_end": "2026-11-27",
-        "source_vintage_start": "2026-11-27",
-        "value": "902038"
+        "source_vintage_end": "2026-12-04",
+        "source_vintage_start": "2026-12-04",
+        "value": "962700"
       },
       "layer": 1,
       "research_eligible": false,
       "series_id": "WTREGEN",
-      "status": "error"
+      "status": "ok"
     }
   },
-  "started_at": "2026-12-03T05:19:10.042260Z"
+  "started_at": "2026-12-04T06:08:40.334454Z"
 }
