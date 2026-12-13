@@ -6,15 +6,40 @@
   "breaks": [
     "자료 개정·공표 지연·이력 부족이 남습니다. 국가 간 합산·빈도 늘리기·결측 보간을 하지 않습니다."
   ],
-  "errors": [],
-  "generated_at": "2026-12-12T08:52:14.684434Z",
-  "github_run_url": "https://github.com/arahant-tech/macro-liquidity-dashboard/actions/runs/48954466795",
+  "errors": [
+    {
+      "code": "http_400",
+      "series_id": "WRESBAL"
+    },
+    {
+      "code": "http_400",
+      "series_id": "WALCL"
+    },
+    {
+      "code": "http_400",
+      "series_id": "ECBASSETSW"
+    },
+    {
+      "code": "http_400",
+      "series_id": "JPNASSETS"
+    },
+    {
+      "code": "http_400",
+      "series_id": "RRPONTSYD"
+    },
+    {
+      "code": "http_400",
+      "series_id": "WTREGEN"
+    }
+  ],
+  "generated_at": "2026-12-13T01:20:54.726881Z",
+  "github_run_url": "https://github.com/arahant-tech/macro-liquidity-dashboard/actions/runs/49050496503",
   "research_eligible": false,
   "schema_version": 1,
   "series": [
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:10.806780Z",
+      "checked_at": "2026-12-13T01:20:51.705752Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-11T16:36:17.713946Z",
@@ -659,13 +684,13 @@
       "research_eligible": false,
       "series_id": "WRESBAL",
       "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "Millions of U.S. Dollars"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:11.704604Z",
+      "checked_at": "2026-12-13T01:20:52.120387Z",
       "frequency": "Weekly, As of Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-11T16:36:18.511837Z",
@@ -1310,13 +1335,13 @@
       "research_eligible": false,
       "series_id": "WALCL",
       "source_url": "https://fred.stlouisfed.org/series/WALCL",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "Millions of U.S. Dollars"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:12.384526Z",
+      "checked_at": "2026-12-13T01:20:52.483530Z",
       "frequency": "Weekly",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-09T17:03:05.872184Z",
@@ -1961,13 +1986,13 @@
       "research_eligible": false,
       "series_id": "ECBASSETSW",
       "source_url": "https://fred.stlouisfed.org/series/ECBASSETSW",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "Millions of Euros"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:13.163155Z",
+      "checked_at": "2026-12-13T01:20:53.274846Z",
       "frequency": "Monthly, End of Period",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-04T06:09:40.814627Z",
@@ -2124,13 +2149,13 @@
       "research_eligible": false,
       "series_id": "JPNASSETS",
       "source_url": "https://fred.stlouisfed.org/series/JPNASSETS",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "100 Million Yen"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:13.859986Z",
+      "checked_at": "2026-12-13T01:20:53.644040Z",
       "frequency": "Daily",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-12T08:52:13.859986Z",
@@ -5307,13 +5332,13 @@
       "research_eligible": false,
       "series_id": "RRPONTSYD",
       "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "Billions of US Dollars"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.529952Z",
+      "checked_at": "2026-12-13T01:20:54.608988Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2026-12-11T16:36:22.139094Z",
@@ -5958,13 +5983,13 @@
       "research_eligible": false,
       "series_id": "WTREGEN",
       "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "Millions of U.S. Dollars"
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.557822Z",
+      "checked_at": "2026-12-13T01:20:54.628483Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-11-13T09:46:51.862457Z",
@@ -6024,7 +6049,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.583525Z",
+      "checked_at": "2026-12-13T01:20:54.646062Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-11-13T09:46:51.884579Z",
@@ -6084,7 +6109,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.592377Z",
+      "checked_at": "2026-12-13T01:20:54.652444Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-11-13T09:46:51.891994Z",
@@ -6144,7 +6169,7 @@
     },
     {
       "chart_type": "bar",
-      "checked_at": "2026-12-12T08:52:14.602302Z",
+      "checked_at": "2026-12-13T01:20:54.659886Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-11-13T09:46:51.901932Z",
@@ -6204,7 +6229,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.602771Z",
+      "checked_at": "2026-12-13T01:20:54.660264Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2026-12-04T06:09:13.698961Z",
@@ -6376,7 +6401,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2026-12-12T08:52:14.618010Z",
+      "checked_at": "2026-12-13T01:20:54.671755Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2026-12-11T00:24:48.955117Z",
@@ -6452,7 +6477,7 @@
     },
     {
       "chart_type": "bar",
-      "checked_at": "2026-12-12T08:52:14.639674Z",
+      "checked_at": "2026-12-13T01:20:54.687108Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2026-12-01T07:04:54.995877Z",
