@@ -1,11 +1,11 @@
 {
   "asset_status": [
     {
-      "age_calendar_days": 3,
+      "age_calendar_days": 4,
       "asset": "BTC",
       "business_date": "2026-12-11",
       "changed": false,
-      "checked_at": "2026-12-15T02:17:00.042299Z",
+      "checked_at": "2026-12-15T21:53:35.434450Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
@@ -94,6 +94,10 @@
         "latest_excluded_dates": [
           {
             "date": "2026-12-14",
+            "reason": "missing_or_nonnumeric_component"
+          },
+          {
+            "date": "2026-12-15",
             "reason": "current_new_york_date_provisional"
           }
         ],
@@ -102,7 +106,8 @@
         "notes": [
           "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
           "12개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
-          "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
+          "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
+          "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component"
         ],
         "observation_date": "2026-12-11",
         "original_release_at": null,
@@ -138,7 +143,7 @@
           "BTC"
         ],
         "source_url": "https://farside.co.uk/btc/",
-        "status": "ok",
+        "status": "partial",
         "track": "crypto",
         "unit": "million USD",
         "unit_evidence_heading": "Bitcoin ETF Flow (US$m)",
@@ -146,11 +151,11 @@
       },
       "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE",
       "stale_after_days": 7,
-      "status": "ok"
+      "status": "partial"
     },
     {
       "asset": "ETH",
-      "checked_at": "2026-12-15T02:17:01.085646Z",
+      "checked_at": "2026-12-15T21:53:36.446016Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "a57ca4f5a55f0b5a0a11898d30cfb59fb861e8f10352ff1ead5afb0869752ff4",
       "last_good_observation": {
@@ -292,7 +297,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261215T021658522907Z_531004a7d814",
+  "capture_id": "20261215T215331998482Z_7a72e036945c",
   "errors": [
     {
       "asset": "ETH",
@@ -301,7 +306,7 @@
       "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2026-12-15T02:17:01.085678Z",
+  "fetched_at": "2026-12-15T21:53:36.446054Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -397,6 +402,10 @@
       "latest_excluded_dates": [
         {
           "date": "2026-12-14",
+          "reason": "missing_or_nonnumeric_component"
+        },
+        {
+          "date": "2026-12-15",
           "reason": "current_new_york_date_provisional"
         }
       ],
@@ -405,7 +414,8 @@
       "notes": [
         "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
         "12개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
-        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
+        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
+        "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component"
       ],
       "observation_date": "2026-12-11",
       "original_release_at": null,
@@ -441,7 +451,7 @@
         "BTC"
       ],
       "source_url": "https://farside.co.uk/btc/",
-      "status": "ok",
+      "status": "partial",
       "track": "crypto",
       "unit": "million USD",
       "unit_evidence_heading": "Bitcoin ETF Flow (US$m)",
@@ -452,9 +462,9 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261215T021658522907Z_531004a7d814/btc_flow_table.html",
-      "raw_sha256": "59b070e7bc8014549e20a540c700852591ba81a4eeebc3ad0a6741f3818f7c90",
-      "retrieved_at": "2026-12-15T02:17:00.042299Z"
+      "raw_path": "raw/20261215T215331998482Z_7a72e036945c/btc_flow_table.html",
+      "raw_sha256": "c4e16d5dcad5032b948b7c326b548c308ee98d78daa9610758f77cf13a0a14a6",
+      "retrieved_at": "2026-12-15T21:53:35.434450Z"
     }
   ],
   "research_eligible": false,
@@ -583,7 +593,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-15T02:16:58.522907Z",
+  "started_at": "2026-12-15T21:53:31.998482Z",
   "status": "partial",
   "success": 1,
   "total": 2
