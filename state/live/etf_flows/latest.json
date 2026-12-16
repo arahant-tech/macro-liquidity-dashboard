@@ -5,7 +5,7 @@
       "asset": "BTC",
       "business_date": "2026-12-11",
       "changed": false,
-      "checked_at": "2026-12-16T09:54:19.373151Z",
+      "checked_at": "2026-12-16T19:58:50.916088Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
@@ -99,6 +99,10 @@
           {
             "date": "2026-12-15",
             "reason": "missing_or_nonnumeric_component"
+          },
+          {
+            "date": "2026-12-16",
+            "reason": "current_new_york_date_provisional"
           }
         ],
         "layer": 5,
@@ -156,7 +160,7 @@
     },
     {
       "asset": "ETH",
-      "checked_at": "2026-12-16T09:54:20.484184Z",
+      "checked_at": "2026-12-16T19:58:51.949493Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "a57ca4f5a55f0b5a0a11898d30cfb59fb861e8f10352ff1ead5afb0869752ff4",
       "last_good_observation": {
@@ -298,7 +302,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261216T095418247794Z_3e1fe50db174",
+  "capture_id": "20261216T195849469995Z_ba2f2fe602cd",
   "errors": [
     {
       "asset": "ETH",
@@ -307,7 +311,7 @@
       "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2026-12-16T09:54:20.484222Z",
+  "fetched_at": "2026-12-16T19:58:51.949523Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -408,6 +412,10 @@
         {
           "date": "2026-12-15",
           "reason": "missing_or_nonnumeric_component"
+        },
+        {
+          "date": "2026-12-16",
+          "reason": "current_new_york_date_provisional"
         }
       ],
       "layer": 5,
@@ -464,9 +472,9 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261216T095418247794Z_3e1fe50db174/btc_flow_table.html",
-      "raw_sha256": "32a2ae25b447a2cdb14a9fcfe27f13dc360258c0e1b41ca0e85e3eb5647fe641",
-      "retrieved_at": "2026-12-16T09:54:19.373151Z"
+      "raw_path": "raw/20261216T195849469995Z_ba2f2fe602cd/btc_flow_table.html",
+      "raw_sha256": "4ce519fa2d1db171f700a71b7d208ce0159a9740a6c832ea5540e4edb8254285",
+      "retrieved_at": "2026-12-16T19:58:50.916088Z"
     }
   ],
   "research_eligible": false,
@@ -595,7 +603,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-16T09:54:18.247794Z",
+  "started_at": "2026-12-16T19:58:49.469995Z",
   "status": "partial",
   "success": 1,
   "total": 2
