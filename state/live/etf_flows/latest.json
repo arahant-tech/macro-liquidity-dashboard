@@ -1,11 +1,11 @@
 {
   "asset_status": [
     {
-      "age_calendar_days": 4,
+      "age_calendar_days": 5,
       "asset": "BTC",
       "business_date": "2026-12-11",
       "changed": false,
-      "checked_at": "2026-12-15T21:53:35.434450Z",
+      "checked_at": "2026-12-16T09:54:19.373151Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
@@ -98,7 +98,7 @@
           },
           {
             "date": "2026-12-15",
-            "reason": "current_new_york_date_provisional"
+            "reason": "missing_or_nonnumeric_component"
           }
         ],
         "layer": 5,
@@ -107,7 +107,8 @@
           "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
           "12개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
           "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
-          "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component"
+          "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component",
+          "더 최근의 2026-12-15 행 제외: missing_or_nonnumeric_component"
         ],
         "observation_date": "2026-12-11",
         "original_release_at": null,
@@ -155,7 +156,7 @@
     },
     {
       "asset": "ETH",
-      "checked_at": "2026-12-15T21:53:36.446016Z",
+      "checked_at": "2026-12-16T09:54:20.484184Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "a57ca4f5a55f0b5a0a11898d30cfb59fb861e8f10352ff1ead5afb0869752ff4",
       "last_good_observation": {
@@ -297,7 +298,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261215T215331998482Z_7a72e036945c",
+  "capture_id": "20261216T095418247794Z_3e1fe50db174",
   "errors": [
     {
       "asset": "ETH",
@@ -306,7 +307,7 @@
       "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2026-12-15T21:53:36.446054Z",
+  "fetched_at": "2026-12-16T09:54:20.484222Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -406,7 +407,7 @@
         },
         {
           "date": "2026-12-15",
-          "reason": "current_new_york_date_provisional"
+          "reason": "missing_or_nonnumeric_component"
         }
       ],
       "layer": 5,
@@ -415,7 +416,8 @@
         "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
         "12개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
         "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
-        "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component"
+        "더 최근의 2026-12-14 행 제외: missing_or_nonnumeric_component",
+        "더 최근의 2026-12-15 행 제외: missing_or_nonnumeric_component"
       ],
       "observation_date": "2026-12-11",
       "original_release_at": null,
@@ -462,9 +464,9 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261215T215331998482Z_7a72e036945c/btc_flow_table.html",
-      "raw_sha256": "c4e16d5dcad5032b948b7c326b548c308ee98d78daa9610758f77cf13a0a14a6",
-      "retrieved_at": "2026-12-15T21:53:35.434450Z"
+      "raw_path": "raw/20261216T095418247794Z_3e1fe50db174/btc_flow_table.html",
+      "raw_sha256": "32a2ae25b447a2cdb14a9fcfe27f13dc360258c0e1b41ca0e85e3eb5647fe641",
+      "retrieved_at": "2026-12-16T09:54:19.373151Z"
     }
   ],
   "research_eligible": false,
@@ -593,7 +595,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-15T21:53:31.998482Z",
+  "started_at": "2026-12-16T09:54:18.247794Z",
   "status": "partial",
   "success": 1,
   "total": 2
