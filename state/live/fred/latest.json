@@ -9,15 +9,15 @@
     "Only the latest five native observations are fetched, so older revisions can be missed.",
     "The collection covers a subset of the five-layer model; missing sources are not imputed."
   ],
-  "capture_id": "20261217T083809743967Z_669e9fff7865",
-  "completed_at": "2026-12-17T08:38:24.082077Z",
+  "capture_id": "20261217T155402600668Z_714d5fc44fcd",
+  "completed_at": "2026-12-17T15:54:17.664323Z",
   "derived": {
     "SOFR_IORB": {
       "formula": "100 * (SOFR - IORB), identical observation date",
       "input_captures": [
         {
-          "raw_path": "raw/20261216T195815989487Z_d28a7cda506e/SOFR.json",
-          "raw_sha256": "4f432dafd9750133d77137ceec3a03dbd2ced78f4f7fbe57208b9143c5f0c4d5",
+          "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/SOFR.json",
+          "raw_sha256": "3f1bd9c00b347f864e55a54d0fb3ea52ed10e8cdb319144db74eb35c48c768f3",
           "series_id": "SOFR"
         },
         {
@@ -26,12 +26,12 @@
           "series_id": "IORB"
         }
       ],
-      "known_by": "2026-12-17T08:38:14.994297Z",
-      "observation_date": "2026-12-15",
+      "known_by": "2026-12-17T15:54:07.588027Z",
+      "observation_date": "2026-12-16",
       "research_eligible": false,
       "status": "ok",
       "units": "basis points",
-      "value": 4.999999999999982
+      "value": 2.999999999999936
     }
   },
   "research_eligible": false,
@@ -39,7 +39,7 @@
   "series": {
     "DPSACBW027SBOG": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-17T08:38:17.003060Z",
+      "checked_at": "2026-12-17T15:54:10.779598Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 15,
@@ -51,9 +51,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/DPSACBW027SBOG.json",
-        "raw_sha256": "79c0d7b2eced434b65b839156f55edd56ed134f8112d8e3f754dac48b93fd0ef",
-        "retrieved_at": "2026-12-17T08:38:17.003060Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/DPSACBW027SBOG.json",
+        "raw_sha256": "d0ece3c8bf1202468834707ca95e0b4c3d496864f87e97b17d23e86e88b334ff",
+        "retrieved_at": "2026-12-17T15:54:10.779598Z"
       },
       "last_good": {
         "fingerprint": "39cfa8b7e9f3539bb47b2c80fa0ffe869fff58e44547a6bf92bec58f217f1734",
@@ -112,7 +112,7 @@
     },
     "DRTSCILM": {
       "block": "bank_credit",
-      "checked_at": "2026-12-17T08:38:23.032664Z",
+      "checked_at": "2026-12-17T15:54:16.870751Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 77,
@@ -124,9 +124,9 @@
         "stale_after_days": 190
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/DRTSCILM.json",
-        "raw_sha256": "46c50b80e5092f50e8fc6826b05c98bc6f16c9c196282f87e92118dc4e273def",
-        "retrieved_at": "2026-12-17T08:38:23.032664Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/DRTSCILM.json",
+        "raw_sha256": "141eae5847c62f13f7b25ff46e2ca4042bca615ff52433635f6be3a3d6ebd569",
+        "retrieved_at": "2026-12-17T15:54:16.870751Z"
       },
       "last_good": {
         "fingerprint": "5af729408babf580fb522fbfe30d8a85f11f4bbd2bfee7af270d711e866ecc9d",
@@ -185,7 +185,7 @@
     },
     "ECBASSETSW": {
       "block": "ecb",
-      "checked_at": "2026-12-17T08:38:21.351628Z",
+      "checked_at": "2026-12-17T15:54:14.863599Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 6,
@@ -197,9 +197,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/ECBASSETSW.json",
-        "raw_sha256": "e56b591cf82ccf76d1a7f867dda1a4561a0fe020b09f9371fd3b7e3f88b2a928",
-        "retrieved_at": "2026-12-17T08:38:21.351628Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/ECBASSETSW.json",
+        "raw_sha256": "64b7d079fdd2e73f0af5fbc64cd204a44f095bae5f9eb4954fed8b3ca32735af",
+        "retrieved_at": "2026-12-17T15:54:14.863599Z"
       },
       "last_good": {
         "fingerprint": "2847b7200ab94e3325eda2bdf8e4f0f024c3a3c58809d444333e1d9b12c4e7db",
@@ -258,7 +258,7 @@
     },
     "IORB": {
       "block": "fed_funding",
-      "checked_at": "2026-12-17T08:38:14.994297Z",
+      "checked_at": "2026-12-17T15:54:08.453364Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 0,
@@ -270,9 +270,9 @@
         "stale_after_days": 7
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/IORB.json",
-        "raw_sha256": "1365ed52975f6083d62400e97d569d5788fb19b292cadffdce0f020609f689bc",
-        "retrieved_at": "2026-12-17T08:38:14.994297Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/IORB.json",
+        "raw_sha256": "c82ee721c4205df2f68b53ea15b9f1cf0483e378f6c86b0f26a9f4a601d5cdff",
+        "retrieved_at": "2026-12-17T15:54:08.453364Z"
       },
       "last_good": {
         "fingerprint": "b74c6aca3e6323ed6b18591064421dc7b1683d07b312a20f3488341ca8825933",
@@ -331,7 +331,7 @@
     },
     "JPNASSETS": {
       "block": "boj",
-      "checked_at": "2026-12-17T08:38:22.069857Z",
+      "checked_at": "2026-12-17T15:54:15.943263Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 46,
@@ -343,9 +343,9 @@
         "stale_after_days": 75
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/JPNASSETS.json",
-        "raw_sha256": "1d0f9f8a14a50db8dc64310e3d3220f126b3b01d2a6ec1309124566390d0d69a",
-        "retrieved_at": "2026-12-17T08:38:22.069857Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/JPNASSETS.json",
+        "raw_sha256": "ba1877db4912901656863a1242870924bd833e8cb2f8ae159693756ed3ecd55e",
+        "retrieved_at": "2026-12-17T15:54:15.943263Z"
       },
       "last_good": {
         "fingerprint": "1100fe3790c39c6e179c3641522fe2e90454f446bb30eda18ad40a190c78ba2c",
@@ -404,7 +404,7 @@
     },
     "MMMFFAQ027S": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-17T08:38:24.039923Z",
+      "checked_at": "2026-12-17T15:54:17.663124Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 78,
@@ -416,9 +416,9 @@
         "stale_after_days": 190
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/MMMFFAQ027S.json",
-        "raw_sha256": "79232187ff59d6a4723fa4cba8bb542664f940f5558175af741fa6ee2b4f58ff",
-        "retrieved_at": "2026-12-17T08:38:24.039923Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/MMMFFAQ027S.json",
+        "raw_sha256": "7f219934a04c8f19e29a36c4ed537b53303302985873f617a653812a5505dea2",
+        "retrieved_at": "2026-12-17T15:54:17.663124Z"
       },
       "last_good": {
         "fingerprint": "23ace696d2dbe7f78fb8096bd94d6e0bab47ddb95c4701c376129fdbc56fcaa0",
@@ -477,7 +477,7 @@
     },
     "RRPONTSYD": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:12.547216Z",
+      "checked_at": "2026-12-17T15:54:05.432432Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 1,
@@ -489,9 +489,9 @@
         "stale_after_days": 7
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/RRPONTSYD.json",
-        "raw_sha256": "a5854a0dbb4984543dd66e872cbb5a14c0747d2f026e55618b4793fb0e69cbb6",
-        "retrieved_at": "2026-12-17T08:38:12.547216Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/RRPONTSYD.json",
+        "raw_sha256": "e52577b4cef031bed22de0047c31e521bfc4814d2f01e9f5bba83510c5174ce2",
+        "retrieved_at": "2026-12-17T15:54:05.432432Z"
       },
       "last_good": {
         "fingerprint": "ca2c2b9f4b0e059c6d32631b9e7199d7d73405d736c45faaad83445c0133a104",
@@ -550,71 +550,71 @@
     },
     "SOFR": {
       "block": "fed_funding",
-      "checked_at": "2026-12-17T08:38:14.159993Z",
+      "checked_at": "2026-12-17T15:54:07.588027Z",
       "error": null,
       "freshness": {
-        "age_calendar_days": 2,
+        "age_calendar_days": 1,
         "basis": "native_observation_date",
-        "basis_date": "2026-12-15",
+        "basis_date": "2026-12-16",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 2,
+        "raw_reference_age_days": 1,
         "reference_date_stale": false,
         "stale_after_days": 7
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/SOFR.json",
-        "raw_sha256": "9ddeb8376bae9a26c991f6a6c874120f58c715c3d9b29a459cd9cbe0e7a2e17f",
-        "retrieved_at": "2026-12-17T08:38:14.159993Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/SOFR.json",
+        "raw_sha256": "3f1bd9c00b347f864e55a54d0fb3ea52ed10e8cdb319144db74eb35c48c768f3",
+        "retrieved_at": "2026-12-17T15:54:07.588027Z"
       },
       "last_good": {
-        "fingerprint": "c5c82af1dc3c407a2266185b06b36799bafae04e88099a31323725a72d559523",
-        "known_by": "2026-12-16T19:58:21.313554Z",
-        "observation_date": "2026-12-15",
+        "fingerprint": "d1bc41f66eb9d38d1d9ce48e58fafe7ed2f5fd620cd9c09eb60871539b7bd263",
+        "known_by": "2026-12-17T15:54:07.588027Z",
+        "observation_date": "2026-12-16",
         "observations": [
           {
+            "date": "2026-12-16",
+            "realtime_end": "2026-12-17",
+            "realtime_start": "2026-12-17",
+            "value": "4.18"
+          },
+          {
             "date": "2026-12-15",
-            "realtime_end": "2026-12-16",
-            "realtime_start": "2026-12-16",
+            "realtime_end": "2026-12-17",
+            "realtime_start": "2026-12-17",
             "value": "4.2"
           },
           {
             "date": "2026-12-14",
-            "realtime_end": "2026-12-16",
-            "realtime_start": "2026-12-16",
+            "realtime_end": "2026-12-17",
+            "realtime_start": "2026-12-17",
             "value": "4.14"
           },
           {
             "date": "2026-12-11",
-            "realtime_end": "2026-12-16",
-            "realtime_start": "2026-12-16",
+            "realtime_end": "2026-12-17",
+            "realtime_start": "2026-12-17",
             "value": "4.13"
           },
           {
             "date": "2026-12-10",
-            "realtime_end": "2026-12-16",
-            "realtime_start": "2026-12-16",
+            "realtime_end": "2026-12-17",
+            "realtime_start": "2026-12-17",
             "value": "4.15"
-          },
-          {
-            "date": "2026-12-09",
-            "realtime_end": "2026-12-16",
-            "realtime_start": "2026-12-16",
-            "value": "3.91"
           }
         ],
         "original_release_at": null,
-        "raw_path": "raw/20261216T195815989487Z_d28a7cda506e/SOFR.json",
-        "raw_sha256": "4f432dafd9750133d77137ceec3a03dbd2ced78f4f7fbe57208b9143c5f0c4d5",
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/SOFR.json",
+        "raw_sha256": "3f1bd9c00b347f864e55a54d0fb3ea52ed10e8cdb319144db74eb35c48c768f3",
         "release_timestamp_verified": false,
         "research_eligible": false,
-        "retrieved_at": "2026-12-16T19:58:21.313554Z",
+        "retrieved_at": "2026-12-17T15:54:07.588027Z",
         "source_frequency": "Daily",
-        "source_last_updated": "2026-12-16 07:02:31-06",
+        "source_last_updated": "2026-12-17 07:02:35-06",
         "source_units": "Percent",
         "source_url": "https://fred.stlouisfed.org/series/SOFR",
-        "source_vintage_end": "2026-12-16",
-        "source_vintage_start": "2026-12-16",
-        "value": "4.2"
+        "source_vintage_end": "2026-12-17",
+        "source_vintage_start": "2026-12-17",
+        "value": "4.18"
       },
       "layer": 1,
       "research_eligible": false,
@@ -623,7 +623,7 @@
     },
     "TOTBKCR": {
       "block": "bank_credit",
-      "checked_at": "2026-12-17T08:38:16.046071Z",
+      "checked_at": "2026-12-17T15:54:09.286418Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 15,
@@ -635,9 +635,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/TOTBKCR.json",
-        "raw_sha256": "db5e19e18a438628d8b70f0c7885df329fe3f93fcded618d585a0dd16975ffe4",
-        "retrieved_at": "2026-12-17T08:38:16.046071Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/TOTBKCR.json",
+        "raw_sha256": "9d37cdab11e03d5d3c30fdfb64d0bcdf456c241e978f5f647ebab4c00da7e207",
+        "retrieved_at": "2026-12-17T15:54:09.286418Z"
       },
       "last_good": {
         "fingerprint": "d1df76f99dd9b3395b3d3b1f7415e861b62d62ddd0885c4b4e120b54aa50ef2c",
@@ -696,7 +696,7 @@
     },
     "TOTLL": {
       "block": "bank_credit",
-      "checked_at": "2026-12-17T08:38:20.070364Z",
+      "checked_at": "2026-12-17T15:54:14.157901Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 15,
@@ -708,9 +708,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/TOTLL.json",
-        "raw_sha256": "1dfe05b7420c78afb992e80f2fe6d15235f61f546eea0ca1cad37c7b4560d0b3",
-        "retrieved_at": "2026-12-17T08:38:20.070364Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/TOTLL.json",
+        "raw_sha256": "7dcf058a8319cb1a78510047de1f81d8c4b7a79dee5018373939b475657e8139",
+        "retrieved_at": "2026-12-17T15:54:14.157901Z"
       },
       "last_good": {
         "fingerprint": "19a290a569a0f6b0d3adeab0d542381f48e319ab0c189707c7110049f9b4603f",
@@ -769,7 +769,7 @@
     },
     "WALCL": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:10.918778Z",
+      "checked_at": "2026-12-17T15:54:03.658451Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -781,9 +781,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WALCL.json",
-        "raw_sha256": "158ce2e7a4bcfca0e0b870fcf7e4491a28e2435aff28aea32f61173e85447fac",
-        "retrieved_at": "2026-12-17T08:38:10.918778Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WALCL.json",
+        "raw_sha256": "3d28e78a6d83640c3b70ecda5a45959c1ae15b7328d9846ca46ad3abea43ab16",
+        "retrieved_at": "2026-12-17T15:54:03.658451Z"
       },
       "last_good": {
         "fingerprint": "2d02642ea439eb830988b51af205dea3922d804a44a5c76817f0e01738ace31c",
@@ -842,7 +842,7 @@
     },
     "WDTGAL": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:19.300400Z",
+      "checked_at": "2026-12-17T15:54:13.339871Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -854,9 +854,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WDTGAL.json",
-        "raw_sha256": "556a0a2f6dc8206fcf323596766501980a1a1280620eda0151ec2df25e20091d",
-        "retrieved_at": "2026-12-17T08:38:19.300400Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WDTGAL.json",
+        "raw_sha256": "971874458f9f3e699db5827b86151130b6b6225f232384e5f62e3f6a695d75b2",
+        "retrieved_at": "2026-12-17T15:54:13.339871Z"
       },
       "last_good": {
         "fingerprint": "46352d9a79f270fe02ef3754603243094c49c55089c3f412a4d69e87f4231226",
@@ -915,7 +915,7 @@
     },
     "WLRRAOL": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:18.516045Z",
+      "checked_at": "2026-12-17T15:54:12.283357Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -927,9 +927,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WLRRAOL.json",
-        "raw_sha256": "1bbfe3b40d0439d8770c7b517164bba3d320b90c28be3443df41b5dbfdca6db9",
-        "retrieved_at": "2026-12-17T08:38:18.516045Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WLRRAOL.json",
+        "raw_sha256": "034186356de758474f253ec6b879433a40d005c677668eaf63efe744f59cfc1b",
+        "retrieved_at": "2026-12-17T15:54:12.283357Z"
       },
       "last_good": {
         "fingerprint": "adcf963f6a9ff7caa782b8b55ac9176775ad120e293cea6a9486f37111c05dae",
@@ -988,7 +988,7 @@
     },
     "WRBWFRBL": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:17.780801Z",
+      "checked_at": "2026-12-17T15:54:11.583319Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -1000,9 +1000,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WRBWFRBL.json",
-        "raw_sha256": "cf7e30d719c3bbc2aa024163c2522126f3e00fb9a7c0276d09dff52a6c405a1c",
-        "retrieved_at": "2026-12-17T08:38:17.780801Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WRBWFRBL.json",
+        "raw_sha256": "2f8c9c90d1db9ae8a1a99de8502c496c2b0c450f0d561a6871afe08dd04679dc",
+        "retrieved_at": "2026-12-17T15:54:11.583319Z"
       },
       "last_good": {
         "fingerprint": "f971bc1627c1139fd60cd2b0cf07212788ec0b709569bb52d04d23a6544cf9a7",
@@ -1061,7 +1061,7 @@
     },
     "WRESBAL": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:11.702497Z",
+      "checked_at": "2026-12-17T15:54:04.566242Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -1073,9 +1073,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WRESBAL.json",
-        "raw_sha256": "e80d7f05bc557002b24e33935ac56c24a21aa0b2329276b635c39aaf4bf79af1",
-        "retrieved_at": "2026-12-17T08:38:11.702497Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WRESBAL.json",
+        "raw_sha256": "1af163f298178d67b32566b760bc63c14ee75415bf07617b09d0f219d0086fc8",
+        "retrieved_at": "2026-12-17T15:54:04.566242Z"
       },
       "last_good": {
         "fingerprint": "b788695542c9bafe93e8c1ab5020d872fd141b2277d3f74f96aca5423343662f",
@@ -1134,7 +1134,7 @@
     },
     "WTREGEN": {
       "block": "fed",
-      "checked_at": "2026-12-17T08:38:13.373121Z",
+      "checked_at": "2026-12-17T15:54:06.259735Z",
       "error": null,
       "freshness": {
         "age_calendar_days": 8,
@@ -1146,9 +1146,9 @@
         "stale_after_days": 21
       },
       "last_capture": {
-        "raw_path": "raw/20261217T083809743967Z_669e9fff7865/WTREGEN.json",
-        "raw_sha256": "1ff9d0bd0e8a35e35f18989febd20cb30592b5b1ef2a663ee1f9196c9ecb975a",
-        "retrieved_at": "2026-12-17T08:38:13.373121Z"
+        "raw_path": "raw/20261217T155402600668Z_714d5fc44fcd/WTREGEN.json",
+        "raw_sha256": "d8ef38ea808d841881a5cde70f53224dd1774c6c8df06d46ec5b1c540dc92f9f",
+        "retrieved_at": "2026-12-17T15:54:06.259735Z"
       },
       "last_good": {
         "fingerprint": "006b3a7ff9c00bd5040bc220c6e83ffb282010d9fda043d917f3872c2c7c9f7b",
@@ -1206,5 +1206,5 @@
       "status": "ok"
     }
   },
-  "started_at": "2026-12-17T08:38:09.743967Z"
+  "started_at": "2026-12-17T15:54:02.600668Z"
 }
