@@ -4,13 +4,8 @@
     "Monthly native CNY units and source accounting identities are retained.",
     "The newest linked annual statistics page is the current publication surface."
   ],
-  "errors": [
-    {
-      "code": "transport_or_io_URLError",
-      "stage": "discovery"
-    }
-  ],
-  "fetched_at": "2026-12-20T13:35:34.213991Z",
+  "errors": [],
+  "fetched_at": "2026-12-20T18:39:43.981892Z",
   "limitations": [
     "PBoC provides public HTML tables rather than a documented public JSON API; layout changes can stop parsing.",
     "Current-year table snapshots do not reconstruct historical real-time vintages.",
@@ -18,13 +13,11 @@
     "TSF stock changes need not equal reported TSF flows because of revisions and coverage changes.",
     "Hourly polling does not make monthly publications intraday data; observations remain research-ineligible pending transformation and provenance review."
   ],
-  "observations": [],
-  "provider": "pboc",
-  "retained_observations": [
+  "observations": [
     {
       "block": "pboc",
       "currency": "CNY",
-      "fetched_at": "2026-12-20T06:40:01.588960Z",
+      "fetched_at": "2026-12-20T18:39:41.461741Z",
       "frequency": "monthly",
       "id": "PBOC_TOTAL_ASSETS",
       "known_by": "2026-12-15T02:16:44.964198Z",
@@ -48,7 +41,7 @@
     {
       "block": "pboc",
       "currency": "CNY",
-      "fetched_at": "2026-12-20T06:40:01.588960Z",
+      "fetched_at": "2026-12-20T18:39:41.461741Z",
       "frequency": "monthly",
       "id": "PBOC_DEPOSITS_OTHER_DEPOSITORY_CORPORATIONS",
       "known_by": "2026-12-15T02:16:44.964198Z",
@@ -72,7 +65,7 @@
     {
       "block": "bank_credit",
       "currency": "CNY",
-      "fetched_at": "2026-12-20T06:40:03.764395Z",
+      "fetched_at": "2026-12-20T18:39:43.134901Z",
       "frequency": "monthly",
       "id": "PBOC_TSF_STOCK",
       "known_by": "2026-12-15T02:16:47.224752Z",
@@ -96,7 +89,7 @@
     {
       "block": "bank_credit",
       "currency": "CNY",
-      "fetched_at": "2026-12-20T06:40:04.493307Z",
+      "fetched_at": "2026-12-20T18:39:43.972273Z",
       "frequency": "monthly",
       "id": "PBOC_TSF_FLOW",
       "known_by": "2026-12-15T02:16:47.821408Z",
@@ -118,6 +111,66 @@
       "value": 15998.0
     }
   ],
-  "sources": [],
-  "status": "error"
+  "provider": "pboc",
+  "publication_year": 2026,
+  "retained_observations": [],
+  "sources": [
+    {
+      "fetched_at": "2026-12-20T18:39:39.027103Z",
+      "known_by": "2026-12-20T18:39:39.027103Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/6314e36292fec63514dd55ed2a6a6efa3d07ff020c93f690d2505bc28ec99fdb.html",
+      "source_sha256": "6314e36292fec63514dd55ed2a6a6efa3d07ff020c93f690d2505bc28ec99fdb",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/index.html"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:39.791648Z",
+      "known_by": "2026-12-20T18:39:39.791648Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/aabe885e1fdcddf81fa2f93f3ff7860088fbe5b48d1bde624b54e79e819ab859.html",
+      "source_sha256": "aabe885e1fdcddf81fa2f93f3ff7860088fbe5b48d1bde624b54e79e819ab859",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/index.html"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:40.604963Z",
+      "known_by": "2026-12-20T18:39:40.604963Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684.html",
+      "source_sha256": "f23ec7c6ef269b79dde9b0336ca9afb4774dcb12ab65a1386ac515e11efbb684",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/hbtjgl/index.html"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:41.461741Z",
+      "known_by": "2026-12-20T18:39:41.461741Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/62ade39d2ca108a534db9ef9a614b4cd53df11bbc828f6d0cc21a5b32af7ceda.html",
+      "source_sha256": "62ade39d2ca108a534db9ef9a614b4cd53df11bbc828f6d0cc21a5b32af7ceda",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418011877240.htm"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:42.280736Z",
+      "known_by": "2026-12-20T18:39:42.280736Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/12fd1a5fa64e8f1aac1bf895e864dfe425dbbc8d0a99b5434d1224f6d713e2e1.html",
+      "source_sha256": "12fd1a5fa64e8f1aac1bf895e864dfe425dbbc8d0a99b5434d1224f6d713e2e1",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116319/2026ntjsj/shrzgm/index.html"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:43.134901Z",
+      "known_by": "2026-12-20T18:39:43.134901Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/47c3ed4c9c874b608019fb5b0576c04eda0f2d0502fb5676aee0893e41384314.html",
+      "source_sha256": "47c3ed4c9c874b608019fb5b0576c04eda0f2d0502fb5676aee0893e41384314",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418023110025.htm"
+    },
+    {
+      "fetched_at": "2026-12-20T18:39:43.972273Z",
+      "known_by": "2026-12-20T18:39:43.972273Z",
+      "original_release_at": null,
+      "raw_path": "raw/pboc/a67b74517edca4e2d3c8f162eaaa3e913bda8d6df5c8ec7196a31b1b913deecb.html",
+      "source_sha256": "a67b74517edca4e2d3c8f162eaaa3e913bda8d6df5c8ec7196a31b1b913deecb",
+      "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418022068355.htm"
+    }
+  ],
+  "status": "ok"
 }
