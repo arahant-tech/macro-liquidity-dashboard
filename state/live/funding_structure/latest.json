@@ -5,7 +5,52 @@
     "Shares use only same-quarter, same-unit, same-scope observations. L1 quality components are not independent liquidity creation stocks.",
     "All observations are current vintage, first usable at actual capture; no historical release timestamp is reconstructed."
   ],
-  "errors": [],
+  "errors": [
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_LCR_LIQUIDITY_BUFFER"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_TOTAL_ASSETS"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL1"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL1_CASH"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL1_GOVERNMENT"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL1_OTHER"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL1_COVERED"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_HQLA_LEVEL2A"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_LCR_BUFFER_ASSET_SHARE"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_LEVEL1_CASH_SHARE"
+    },
+    {
+      "code": "source_TimeoutError",
+      "series_id": "ECB_SI_LEVEL1_GOVERNMENT_SHARE"
+    }
+  ],
   "limitations": [
     "ACM is itself a model estimate, re-estimated monthly using a full sample; historical revisions prohibit treating this download as a real-time research vintage.",
     "ECB covers significant institutions in the SSM with a changing sample. It does not cover the world, all EU banks, dealers or nonbanks.",
@@ -51,7 +96,11 @@
       "unit": "percent",
       "units": "percent",
       "value": 0.63048474741758
-    },
+    }
+  ],
+  "provider": "funding_structure",
+  "research_eligible": false,
+  "retained_observations": [
     {
       "block": "funding_structure",
       "frequency": "quarterly",
@@ -508,33 +557,20 @@
       "value": 35.23415807209126
     }
   ],
-  "provider": "funding_structure",
-  "research_eligible": false,
-  "retained_observations": [],
   "sources": [
     {
-      "known_by": "2026-12-23T02:38:42.230623Z",
+      "known_by": "2026-12-23T10:31:30.322876Z",
       "original_release_at": null,
       "raw_path": "raw/funding_structure/336d635009267f07c90c902a5389ef7f0bd0318871bdfbda243b8b8d04609029.csv",
       "raw_scope": "original_public_source_csv",
       "raw_sha256": "336d635009267f07c90c902a5389ef7f0bd0318871bdfbda243b8b8d04609029",
       "release_timestamp_verified": false,
-      "retrieved_at": "2026-12-23T02:38:42.230623Z",
+      "retrieved_at": "2026-12-23T10:31:30.322876Z",
       "source_url": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/acmPlot_data.csv"
-    },
-    {
-      "known_by": "2026-12-23T02:38:46.675384Z",
-      "original_release_at": null,
-      "raw_path": "raw/funding_structure/45acfcfb7d91e76ae1e8e590323d567de7bba5ae09a54ef4e601379c244759c5.csv",
-      "raw_scope": "original_public_source_csv",
-      "raw_sha256": "45acfcfb7d91e76ae1e8e590323d567de7bba5ae09a54ef4e601379c244759c5",
-      "release_timestamp_verified": false,
-      "retrieved_at": "2026-12-23T02:38:46.675384Z",
-      "source_url": "https://data-api.ecb.europa.eu/service/data/SUP/Q.B01.W0._Z.A6310+A0000+A6400+A6401+A6250+A6403+A6404+A6280._T.SII._Z.ALL.LE.E.C?format=csvdata&lastNObservations=1"
     }
   ],
-  "status": "ok",
-  "success": 12,
+  "status": "partial",
+  "success": 1,
   "total": 12,
   "unconnected": [
     {
