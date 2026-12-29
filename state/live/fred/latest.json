@@ -9,29 +9,13 @@
     "Only the latest five native observations are fetched, so older revisions can be missed.",
     "The collection covers a subset of the five-layer model; missing sources are not imputed."
   ],
-  "capture_id": "20261228T224630454590Z_4beb32821e3c",
-  "completed_at": "2026-12-28T22:46:44.871177Z",
+  "capture_id": "20261229T044423116774Z_6f1733f1e9a1",
+  "completed_at": "2026-12-29T04:44:29.504886Z",
   "derived": {
     "SOFR_IORB": {
-      "formula": "100 * (SOFR - IORB), identical observation date",
-      "input_captures": [
-        {
-          "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/SOFR.json",
-          "raw_sha256": "928931c75c8411611967dc41ab094581990efcd271b9eb4fc71e075a75bff9bd",
-          "series_id": "SOFR"
-        },
-        {
-          "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/IORB.json",
-          "raw_sha256": "0f090fab240c0db48c0e4f0eac2c8b6e724c0f81a1cf3599d50b1c1204da9265",
-          "series_id": "IORB"
-        }
-      ],
-      "known_by": "2026-12-28T22:46:35.991184Z",
-      "observation_date": "2026-12-24",
+      "reason": "both_inputs_must_have_successful_capture",
       "research_eligible": false,
-      "status": "ok",
-      "units": "basis points",
-      "value": 6.99999999999994
+      "status": "unavailable"
     }
   },
   "research_eligible": false,
@@ -39,21 +23,17 @@
   "series": {
     "DPSACBW027SBOG": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-28T22:46:37.716355Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:26.537211Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 12,
+        "age_calendar_days": 13,
         "basis": "native_observation_date",
         "basis_date": "2026-12-16",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 12,
+        "raw_reference_age_days": 13,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/DPSACBW027SBOG.json",
-        "raw_sha256": "396c7142d9127b62b411d35eca3d62d144f44cc585367a642ed7fce9bce946ad",
-        "retrieved_at": "2026-12-28T22:46:37.716355Z"
       },
       "last_good": {
         "fingerprint": "d539b8071ecf97ebf6c3e9b5479e3467309bf27ded8567aeaa8beaeedfad37b6",
@@ -108,25 +88,21 @@
       "layer": 2,
       "research_eligible": false,
       "series_id": "DPSACBW027SBOG",
-      "status": "ok"
+      "status": "error"
     },
     "DRTSCILM": {
       "block": "bank_credit",
-      "checked_at": "2026-12-28T22:46:44.134957Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:29.160098Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 88,
+        "age_calendar_days": 89,
         "basis": "native_observation_date",
         "basis_date": "2026-10-01",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 88,
+        "raw_reference_age_days": 89,
         "reference_date_stale": false,
         "stale_after_days": 190
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/DRTSCILM.json",
-        "raw_sha256": "5425d0d3c0871c64d655c1544f9427b59ac4e2472bad0f23740284d9b636020b",
-        "retrieved_at": "2026-12-28T22:46:44.134957Z"
       },
       "last_good": {
         "fingerprint": "5af729408babf580fb522fbfe30d8a85f11f4bbd2bfee7af270d711e866ecc9d",
@@ -181,25 +157,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "DRTSCILM",
-      "status": "ok"
+      "status": "error"
     },
     "ECBASSETSW": {
       "block": "ecb",
-      "checked_at": "2026-12-28T22:46:42.366146Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:28.444416Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 10,
+        "age_calendar_days": 11,
         "basis": "native_observation_date",
         "basis_date": "2026-12-18",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 10,
+        "raw_reference_age_days": 11,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/ECBASSETSW.json",
-        "raw_sha256": "acf43845d898fda70e83a9e80bb9af12fef60cda1c4c23d74e253c4513be917f",
-        "retrieved_at": "2026-12-28T22:46:42.366146Z"
       },
       "last_good": {
         "fingerprint": "0a450fffc97951d6128702ed940ddec9e51c644fb3e3e0254d460f295f03d556",
@@ -254,25 +226,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "ECBASSETSW",
-      "status": "ok"
+      "status": "error"
     },
     "IORB": {
       "block": "fed_funding",
-      "checked_at": "2026-12-28T22:46:35.991184Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:25.744766Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 0,
+        "age_calendar_days": 1,
         "basis": "native_observation_date",
         "basis_date": "2026-12-28",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 0,
+        "raw_reference_age_days": 1,
         "reference_date_stale": false,
         "stale_after_days": 7
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/IORB.json",
-        "raw_sha256": "0f090fab240c0db48c0e4f0eac2c8b6e724c0f81a1cf3599d50b1c1204da9265",
-        "retrieved_at": "2026-12-28T22:46:35.991184Z"
       },
       "last_good": {
         "fingerprint": "ee346cbe05fa262e9db574b3bc1e5491149cfb2dc9ee6f1e5371dd61997d1c00",
@@ -327,25 +295,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "IORB",
-      "status": "ok"
+      "status": "error"
     },
     "JPNASSETS": {
       "block": "boj",
-      "checked_at": "2026-12-28T22:46:43.324099Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:28.817309Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 57,
+        "age_calendar_days": 58,
         "basis": "native_observation_date",
         "basis_date": "2026-11-01",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 57,
+        "raw_reference_age_days": 58,
         "reference_date_stale": false,
         "stale_after_days": 75
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/JPNASSETS.json",
-        "raw_sha256": "65bf786859ae0928e4866f4fe3d716008351405b58441ef0bb217de22f518a52",
-        "retrieved_at": "2026-12-28T22:46:43.324099Z"
       },
       "last_good": {
         "fingerprint": "1100fe3790c39c6e179c3641522fe2e90454f446bb30eda18ad40a190c78ba2c",
@@ -400,25 +364,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "JPNASSETS",
-      "status": "ok"
+      "status": "error"
     },
     "MMMFFAQ027S": {
       "block": "sector_distribution",
-      "checked_at": "2026-12-28T22:46:44.869623Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:29.504832Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 89,
+        "age_calendar_days": 90,
         "basis": "verified_quarter_end",
         "basis_date": "2026-09-30",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 180,
+        "raw_reference_age_days": 181,
         "reference_date_stale": false,
         "stale_after_days": 190
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/MMMFFAQ027S.json",
-        "raw_sha256": "273d31ebe61664b10dbe4178a036afa7299493504c7ff48f22184c32aa5e9d95",
-        "retrieved_at": "2026-12-28T22:46:44.869623Z"
       },
       "last_good": {
         "fingerprint": "23ace696d2dbe7f78fb8096bd94d6e0bab47ddb95c4701c376129fdbc56fcaa0",
@@ -473,25 +433,21 @@
       "layer": 2,
       "research_eligible": false,
       "series_id": "MMMFFAQ027S",
-      "status": "ok"
+      "status": "error"
     },
     "RRPONTSYD": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:32.957967Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:24.342657Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 0,
+        "age_calendar_days": 1,
         "basis": "native_observation_date",
         "basis_date": "2026-12-28",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 0,
+        "raw_reference_age_days": 1,
         "reference_date_stale": false,
         "stale_after_days": 7
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/RRPONTSYD.json",
-        "raw_sha256": "a6731031b62c2cd8818e9bd8c913cae44fe81a4963347fa5e11e21e8d5c89031",
-        "retrieved_at": "2026-12-28T22:46:32.957967Z"
       },
       "last_good": {
         "fingerprint": "7d6ff6160a3d61a5b61b47a793540e24ca72f9c3f398786d1996dfdaeb594354",
@@ -540,25 +496,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "RRPONTSYD",
-      "status": "ok"
+      "status": "error"
     },
     "SOFR": {
       "block": "fed_funding",
-      "checked_at": "2026-12-28T22:46:34.874933Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:25.411207Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 4,
+        "age_calendar_days": 5,
         "basis": "native_observation_date",
         "basis_date": "2026-12-24",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 4,
+        "raw_reference_age_days": 5,
         "reference_date_stale": false,
         "stale_after_days": 7
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/SOFR.json",
-        "raw_sha256": "928931c75c8411611967dc41ab094581990efcd271b9eb4fc71e075a75bff9bd",
-        "retrieved_at": "2026-12-28T22:46:34.874933Z"
       },
       "last_good": {
         "fingerprint": "7fa1feb229052007a582aa73c936c9edefa3837d658395ddb15b8d61c7fa968c",
@@ -613,25 +565,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "SOFR",
-      "status": "ok"
+      "status": "error"
     },
     "TOTBKCR": {
       "block": "bank_credit",
-      "checked_at": "2026-12-28T22:46:36.980656Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:26.175625Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 12,
+        "age_calendar_days": 13,
         "basis": "native_observation_date",
         "basis_date": "2026-12-16",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 12,
+        "raw_reference_age_days": 13,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/TOTBKCR.json",
-        "raw_sha256": "fb1245dea9961333fc4da1db42e4df309a37b8954f0f146eb3585544f11045ec",
-        "retrieved_at": "2026-12-28T22:46:36.980656Z"
       },
       "last_good": {
         "fingerprint": "8c9bf841e37c2d0baf9e6eb1b8825d6021fa82c045ab053edd002ef9a47f9d62",
@@ -686,25 +634,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "TOTBKCR",
-      "status": "ok"
+      "status": "error"
     },
     "TOTLL": {
       "block": "bank_credit",
-      "checked_at": "2026-12-28T22:46:41.487455Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:28.065956Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 12,
+        "age_calendar_days": 13,
         "basis": "native_observation_date",
         "basis_date": "2026-12-16",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 12,
+        "raw_reference_age_days": 13,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/TOTLL.json",
-        "raw_sha256": "c8985fb116ee5e16c2d99994546a857a3ffe63873db276bec3bae47e783c864c",
-        "retrieved_at": "2026-12-28T22:46:41.487455Z"
       },
       "last_good": {
         "fingerprint": "ed11e40dffac522e2c4cc73f37ca034c689c91b121b2d15f494e346ba9db516d",
@@ -759,25 +703,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "TOTLL",
-      "status": "ok"
+      "status": "error"
     },
     "WALCL": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:31.249020Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:23.571386Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WALCL.json",
-        "raw_sha256": "dbea43c9babdd3842001b59dc5e96d12649138446d97b9e88391824fafdac2db",
-        "retrieved_at": "2026-12-28T22:46:31.249020Z"
       },
       "last_good": {
         "fingerprint": "d5e3e77ba3848e8c4b706d6a14dbc62d519ef9f8db7b3248f7c189a602cbed37",
@@ -832,25 +772,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WALCL",
-      "status": "ok"
+      "status": "error"
     },
     "WDTGAL": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:40.619813Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:27.665622Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WDTGAL.json",
-        "raw_sha256": "d7589a7c1bfe604ab2586765c9cc57f4667907fa2dbee5a1626626aad27fb477",
-        "retrieved_at": "2026-12-28T22:46:40.619813Z"
       },
       "last_good": {
         "fingerprint": "39166a73ab1bd8ee10a2ba0957ca0929729747254e1509d021b48d154a48de99",
@@ -905,25 +841,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WDTGAL",
-      "status": "ok"
+      "status": "error"
     },
     "WLRRAOL": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:39.417493Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:27.316872Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WLRRAOL.json",
-        "raw_sha256": "07ee429d9353ac410983906d227892a849fb06c34d0050efdcaf36ceae3aa09e",
-        "retrieved_at": "2026-12-28T22:46:39.417493Z"
       },
       "last_good": {
         "fingerprint": "5e6199d853e1c3ad7e4ecfb4d55cab5bedd405c5ed45be5f629b1263d3067801",
@@ -978,25 +910,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WLRRAOL",
-      "status": "ok"
+      "status": "error"
     },
     "WRBWFRBL": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:38.563264Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:26.948407Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WRBWFRBL.json",
-        "raw_sha256": "5516272cbd05592a07014734116bcbb4eedccbf3c6f5e96f0c10b24406d4a546",
-        "retrieved_at": "2026-12-28T22:46:38.563264Z"
       },
       "last_good": {
         "fingerprint": "f24aac405b9736e1966049ca45d2915aaa4d8c783d7e629efd210396ec193f3c",
@@ -1051,25 +979,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WRBWFRBL",
-      "status": "ok"
+      "status": "error"
     },
     "WRESBAL": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:32.047664Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:23.906556Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WRESBAL.json",
-        "raw_sha256": "5f50a2ea87fa79675f6304d13b86591960633f8b86b723482cf6a8ab2579be2a",
-        "retrieved_at": "2026-12-28T22:46:32.047664Z"
       },
       "last_good": {
         "fingerprint": "d03b6ec57dd065f5f06a965242e9622a8162314b69469d880d4e1bc7d6ab3687",
@@ -1124,25 +1048,21 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WRESBAL",
-      "status": "ok"
+      "status": "error"
     },
     "WTREGEN": {
       "block": "fed",
-      "checked_at": "2026-12-28T22:46:34.110663Z",
-      "error": null,
+      "checked_at": "2026-12-29T04:44:24.722193Z",
+      "error": "http_400",
+      "fetch_failed": true,
       "freshness": {
-        "age_calendar_days": 5,
+        "age_calendar_days": 6,
         "basis": "native_observation_date",
         "basis_date": "2026-12-23",
         "definition": "Age of the verified economic period end where configured, otherwise the native reference date; not a certification of the release schedule.",
-        "raw_reference_age_days": 5,
+        "raw_reference_age_days": 6,
         "reference_date_stale": false,
         "stale_after_days": 21
-      },
-      "last_capture": {
-        "raw_path": "raw/20261228T224630454590Z_4beb32821e3c/WTREGEN.json",
-        "raw_sha256": "f2f1c6989282450d7c0323efe5aaadafbe7138e36429f35920d47c3d85949ab2",
-        "retrieved_at": "2026-12-28T22:46:34.110663Z"
       },
       "last_good": {
         "fingerprint": "4b86e20f4d09c9d6242ad520c969f275a5a7322264f1d6562e2e2900c32eccf8",
@@ -1197,8 +1117,8 @@
       "layer": 1,
       "research_eligible": false,
       "series_id": "WTREGEN",
-      "status": "ok"
+      "status": "error"
     }
   },
-  "started_at": "2026-12-28T22:46:30.454590Z"
+  "started_at": "2026-12-29T04:44:23.116774Z"
 }
